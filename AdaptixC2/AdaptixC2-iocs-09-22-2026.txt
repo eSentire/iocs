@@ -1,0 +1,22 @@
+URL:
+
+hxxps://taibeianmo.oss-cn-hongkong.aliyuncs[.]com/mscopilot.exe - Download URL for AdaptixC2 implant 
+hxxps://uneedcargo.oss-accelerate.aliyuncs[.]com/65722.txt - Additional OSINT-discovered download URL for the same AdaptixC2 implant 
+
+IP:
+
+47.79.64[.]225 - Download IP for AdaptixC2 implant (ASN 45102 Alibaba (US) Technology Co., Ltd. ) 
+156.227.0[.]13 - AdaptixC2 C2 server IP 
+
+File:
+
+d2e55213a02fd16a077298c986130522eb63196bdf8a8c1aec0eed6ef318b222 - Trojanized Microsoft Copilot w/ AdaptixC2 implant
+cf6dd15baf5ef66432a95b5a2ec64ba5c6de565b3fb9e10ae01b1a91612a1c2c - Trojanized wa_3rd_party_host_64.exe (named as PulseSecure.exe) w/ AdaptixC2 implant
+bc5fd75b307c2a11a602fbedb8275e0836ddf81cdd43af00a6bf0d850ff6cf58 - Java bytecode stage 1 loader (jakarta variant)
+33d0a8294d2520608dbc4901c3ebd525aaeb7b8eceba9d140f62efa419a8c55a - Java bytecode stage 1 loader (javax variant)
+a8ff38e5f21a5202e1ce33e62b9ddde4ec4faffabd52a4a146cff18c877fe7ca - Decompiled stage 1 loader (jakarta variant)
+f893ab902cf0ad1a62cdfe04c58ba7560db7a0f5153303af18bd549c6619a044 - Decompiled stage 1 loader (javax variant)
+9c8760f8b973360701774bc56c7c97295eb42d49a02a281cbaadc32c973bd8b2 - Java bytecode stage 2 shell (jakarta variant)
+d91c10536293d23bd3ebfc0f922e367303f455571556d83684170183dd6897f4 - Java bytecode stage 2 shell (javax variant)
+8673371d266d041dae20f64e0532d2bca65c3b09a6c0faf16a6546e6067bac2e - Decompiled stage 2 shell (jakarta variant)
+1a7541b30dcccd91e969f0e1586ba18fbf3a7d78f960654a5c1489108e516180 - Decompiled stage 2 shell (javax variant)
